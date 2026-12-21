@@ -1,10 +1,15 @@
-some code change
-version.rb change
-changelog.md change
+# any_logger のリリース
 
-$rake gem:check
+初回のみ、RubyGems の any_logger で Trusted Publisher に所有者
+`milkeclair`、リポジトリ `any_logger`、ワークフロー `release.yml`、
+環境 `release` を設定します。GitHub の `release` 環境では、
+リリース用タグだけを許可し、必要に応じて承認者を指定します。
+長期の API キーは不要です。
 
-$git commit
-$git push
+1. `lib/any_logger/version.rb` と `CHANGELOG.md` を更新して main にマージします。
+2. main の Ruby と Verify action lockfile が成功したら、そのコミットへ未公開の
+   `vMAJOR.MINOR.PATCH` タグを付け、タグだけを push します。
+3. Publish gem の成功後、<https://rubygems.org/gems/any_logger/versions> に
+   新バージョンが載ったことを確認します。
 
-$rake gem:push
+通常の main への push や Dependabot のマージだけでは公開しません。
