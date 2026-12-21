@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-21
+
+- RubyGems Trusted Publishing によるリリースに切り替え。ライブラリの挙動に変更なし。
+
 ## [0.1.0] - 2025-01-14
 
 - Initial release
